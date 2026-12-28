@@ -1,0 +1,4 @@
+interface:
+  display_name: "jimmy-kb-starter（极米手环知识库向导）"
+  short_description: "5 步交互式搭建极米手环自动冷备、每日录音清洗、人物页与热词表闭环"
+  default_prompt: "请使用 $jimmy-kb-starter 按照 5 步交互式安装向导，帮我体检电脑环境并搭好极米手环自动入库与每日录音清洗知识库。"
